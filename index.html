@@ -70,8 +70,8 @@
   <button id="stopBtn" onclick="stopTimer()">ストップ</button>
   <button id="resetBtn" onclick="resetTimer()">リセット</button>
 
-  <audio id="beepSound" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio>
-
+  <!-- <audio id="beepSound" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio> -->
+  
   <script>
     let totalSeconds = 0;
     let timerInterval = null;
@@ -143,7 +143,7 @@
 
     function notifyTimeUp() {
       document.body.classList.add('alert');
-      document.getElementById('beepSound').play();
+      // document.getElementById('beepSound').play();
     }
   </script>
 </body>
